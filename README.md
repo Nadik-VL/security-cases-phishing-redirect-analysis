@@ -147,3 +147,4 @@ security-cases-phishing-redirect-analysis/
 ```
 
 - **[Чек-лист проверки ссылок и редиректов (checklist.md)](./checklist.md)** — пошаговое руководство по безопасному анализу трафика, заголовков `Location`, `CSP`, `Rate Limiting` и OAuth-параметров без риска компрометации рабочей среды.
+
